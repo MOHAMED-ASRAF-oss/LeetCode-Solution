@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0225-implement-stack-using-queues) |
 ## Queue
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 ## Concurrency
 |  |
