@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Number Theory
 |  |
@@ -55,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0029-divide-two-integers) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
+## Simulation
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
