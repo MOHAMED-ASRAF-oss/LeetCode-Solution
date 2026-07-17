@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1470-shuffle-the-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Combinatorics
 |  |
