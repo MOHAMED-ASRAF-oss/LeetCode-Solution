@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1470-shuffle-the-array) |
+| [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Hash Table
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
+| [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 ## Stack
 |  |
 | ------- |
