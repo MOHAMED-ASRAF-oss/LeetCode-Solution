@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
+| [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Math
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0225-implement-stack-using-queues) |
+| [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 ## Simulation
 |  |
@@ -106,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
+## Tree
+|  |
+| ------- |
+| [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
+## Depth-First Search
+|  |
+| ------- |
+| [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 <!---LeetCode Topics End-->
