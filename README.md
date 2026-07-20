@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
+| [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 | [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
@@ -124,5 +126,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 <!---LeetCode Topics End-->
