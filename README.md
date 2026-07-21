@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
 | [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
+| [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Math
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0002-add-two-numbers) |
+| [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
 ## Recursion
 |  |
 | ------- |
@@ -74,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0225-implement-stack-using-queues) |
+| [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 ## Simulation
@@ -141,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
