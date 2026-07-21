@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0065-valid-number) |
+| [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -138,5 +139,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
