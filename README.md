@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
 | [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0008-string-to-integer-atoi) |
+| [0014-longest-common-prefix](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0065-valid-number) |
@@ -165,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
