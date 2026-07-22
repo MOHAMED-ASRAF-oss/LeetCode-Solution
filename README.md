@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0035-search-insert-position) |
 | [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
 | [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Math
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
+| [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3499-maximize-active-section-with-trade-i) |
