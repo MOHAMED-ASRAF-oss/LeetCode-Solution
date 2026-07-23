@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0509-fibonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Concurrency
