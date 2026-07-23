@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Concurrency
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Hash Function
 |  |
 | ------- |
