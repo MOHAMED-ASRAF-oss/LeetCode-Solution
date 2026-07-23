@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0001-two-sum) |
 | [0705-design-hashset](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0771-jewels-and-stones](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1600-throne-inheritance](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1600-throne-inheritance) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0344-reverse-string) |
+| [0771-jewels-and-stones](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1768-merge-strings-alternately) |
