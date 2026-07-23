@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0029-divide-two-integers) |
+| [0415-add-strings](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0509-fibonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0415-add-strings](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0415-add-strings) |
 | [1260-shift-2d-grid](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1260-shift-2d-grid) |
 | [1603-design-parking-system](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1603-design-parking-system) |
 | [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0344-reverse-string) |
+| [0415-add-strings](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1108-defanging-an-ip-address) |
