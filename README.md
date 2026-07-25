@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/0509-fibonacci-number) |
+| [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/MOHAMED-ASRAF-oss/LeetCode-Solution/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
 ## Memoization
 |  |
 | ------- |
